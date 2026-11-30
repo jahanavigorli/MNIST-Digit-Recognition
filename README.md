@@ -46,8 +46,15 @@ pip install tensorflow
 python mnist_digit_recognition.py
 ```
 ## Results
-The model is evaluated using 10,000 unseen test images.
-The final test accuracy is displayed after evaluation.
+
+The trained Neural Network was evaluated on 10,000 unseen MNIST test images.
+
+- **Test Accuracy:** 97.71%
+- **Training Epochs:** 5
+- **Batch Size:** 32
+- **Optimizer:** Adam
+
+The model successfully recognizes handwritten digits from 0 to 9 with 97.71% test accuracy.
 
 ## Learning Outcomes
 - Understanding Neural Network fundamentals.
