@@ -55,7 +55,9 @@ The trained Neural Network was evaluated on 10,000 unseen MNIST test images.
 - **Optimizer:** Adam
 
 The model successfully recognizes handwritten digits from 0 to 9 with 97.71% test accuracy.
+## Training Output
 
+![Training Result](mnist_training_result.png.png)
 ## Learning Outcomes
 - Understanding Neural Network fundamentals.
 - Working with TensorFlow and Keras.
