@@ -52,7 +52,7 @@ The trained Neural Network was evaluated on 10,000 unseen MNIST test images.
 - **Test Accuracy:** 97.71%
 - **Training Epochs:** 5
 - **Batch Size:** 32
-- **Optimizer:** Adam
+- **Optimizer:** Adam 
 
 The model successfully recognizes handwritten digits from 0 to 9 with 97.71% test accuracy.
 ## Training Output
@@ -62,7 +62,7 @@ The model successfully recognizes handwritten digits from 0 to 9 with 97.71% tes
 - Understanding Neural Network fundamentals.
 - Working with TensorFlow and Keras.
 - Understanding data normalization.
-- Learning about ReLU and Softmax activation functions.
+- Learning about ReLU activation function and Softmax            activation functions.
 - Training and evaluating a Deep Learning model.
 
 ## Author
